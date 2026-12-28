@@ -1,6 +1,6 @@
 {
   "required": true,
-  "package": "com.kaeden.clearframe.mixin",
+  "package": "com.jamie.clearframe.mixin",
   "compatibilityLevel": "JAVA_25",
   "client": ["EntityRenderDispatcherMixin", "BlockEntityRenderDispatcherMixin", "EntityRendererInvoker", "LevelExtractorMixin"],
   "injectors": { "defaultRequire": 1 }

@@ -1,6 +1,6 @@
-package com.kaeden.clearframe.mixin;
+package com.jamie.clearframe.mixin;
 
-import com.kaeden.clearframe.ClearframeClient;
+import com.jamie.clearframe.ClearframeClient;
 import net.minecraft.client.Camera;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.renderer.extract.LevelExtractor;

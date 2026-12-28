@@ -46,7 +46,7 @@ very small cost.
 clearframe/
   build.gradle, settings.gradle, gradle.properties, gradlew   Gradle 9.9.4 + Fabric Loom 1.20.2
   src/main/resources/fabric.mod.json, clearframe.mixins.json
-  src/main/java/com/kaeden/clearframe/
+  src/main/java/com/jamie/clearframe/
     ClearframeClient.java    entrypoint, /clearframe command, what may be culled, frame stats
     ClearframeConfig.java    config/clearframe.json
     OcclusionCuller.java     background ray tests (3D DDA through loaded chunk sections)

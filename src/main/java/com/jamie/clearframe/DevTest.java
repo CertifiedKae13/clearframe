@@ -1,4 +1,4 @@
-package com.kaeden.clearframe;
+package com.jamie.clearframe;
 
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.minecraft.client.Minecraft;

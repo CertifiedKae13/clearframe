@@ -1,4 +1,4 @@
-package com.kaeden.clearframe.mixin;
+package com.jamie.clearframe.mixin;
 
 import net.minecraft.client.renderer.entity.EntityRenderer;
 import net.minecraft.world.entity.Entity;

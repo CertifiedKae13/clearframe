@@ -1,4 +1,4 @@
-package com.kaeden.clearframe;
+package com.jamie.clearframe;
 
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;

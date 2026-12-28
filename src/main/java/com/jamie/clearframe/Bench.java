@@ -1,4 +1,4 @@
-package com.kaeden.clearframe;
+package com.jamie.clearframe;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;

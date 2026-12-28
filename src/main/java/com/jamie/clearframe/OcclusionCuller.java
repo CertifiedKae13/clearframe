@@ -1,4 +1,4 @@
-package com.kaeden.clearframe;
+package com.jamie.clearframe;
 
 import java.util.Iterator;
 import java.util.Map;

@@ -4,10 +4,10 @@
   "version": "${version}",
   "name": "Clearframe",
   "description": "Raises FPS without touching how the game looks: skips drawing entities and block entities that are completely hidden behind solid blocks.",
-  "authors": ["Kaeden"],
+  "authors": ["Jamie"],
   "license": "MIT",
   "environment": "client",
-  "entrypoints": { "client": ["com.kaeden.clearframe.ClearframeClient"] },
+  "entrypoints": { "client": ["com.jamie.clearframe.ClearframeClient"] },
   "mixins": ["clearframe.mixins.json"],
   "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*" }
 }

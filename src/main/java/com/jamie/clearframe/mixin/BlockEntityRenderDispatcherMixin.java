@@ -1,6 +1,6 @@
-package com.kaeden.clearframe.mixin;
+package com.jamie.clearframe.mixin;
 
-import com.kaeden.clearframe.ClearframeClient;
+import com.jamie.clearframe.ClearframeClient;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderDispatcher;
 import net.minecraft.client.renderer.feature.ModelFeatureRenderer;
 import net.minecraft.core.BlockPos;

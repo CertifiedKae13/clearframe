@@ -1,4 +1,4 @@
-package com.kaeden.clearframe;
+package com.jamie.clearframe;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
